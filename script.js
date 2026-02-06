@@ -1,5 +1,7 @@
 async function fetchData (place){
-    const data = await fetch(`https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/${place}?key=TYBSN8LZKYPL5Q8U4Q6KZWR6X`)
+
+    // do not forget to change the API
+    const data = await fetch(`https://weather.visualcrossing.com/VisualCrossingWebServices/rest/services/timeline/${place}?key=YOURAPI`)
     
     return data.json();
 }
